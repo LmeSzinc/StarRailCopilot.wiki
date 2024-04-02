@@ -4,7 +4,7 @@ Auto-installers are available only on Windows, manual installation is required o
 
 ## Download
 
-Download the latest auto-installer on [Github Releases](https://github.com/LmeSzinc/StarRailCopilot/releases), but don't download the source code.
+Download the latest auto-installer on [Github Releases](https://github.com/LmeSzinc/StarRailCopilot/releases), don't download the source code.
 
 After the download is complete, unzip the auto-installer and double-click to open `src.exe` inside.
 
