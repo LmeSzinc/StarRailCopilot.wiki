@@ -157,3 +157,7 @@ python gui.py
 ```
 
 在浏览器访问 `127.0.0.1:22367`
+
+若在启动 SRC 后遇到了 `atx-agent` 相关的错误，请[参考此处](https://github.com/openatx/atx-agent/blob/master/DEVELOP.md#编译方法)编译需要的版本。例如，在M系列芯片的 Mac 上需要在编译时设置 `GOARCH=arm64`。
+
+编译成功后使用 ADB 将 `atx-agent` 推送至模拟器的 `/data/local/tmp/` 目录下并重启 SRC。问题将在模拟器成功安装 `atx-agent` 后消失。
