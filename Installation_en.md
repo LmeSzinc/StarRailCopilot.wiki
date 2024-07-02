@@ -137,10 +137,16 @@ conda activate src
 >
 > If you don't have a prefix or the prefix is `(base)`, you failed to activate the environment.
 
-Install requirements.
+If you are using Windows, install requirements with:
 
 ```
 pip install -r requirements.txt
+```
+
+If you are using Mac or Linux, install requirements with:
+
+```
+pip install -r requirements-in.txt
 ```
 
 ### Prepare env

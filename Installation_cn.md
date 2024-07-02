@@ -137,10 +137,16 @@ conda activate src
 >
 > 如果你没有前缀，或者前缀是 `(base)`，说明没有成功激活虚拟环境。
 
-安装 requirements.txt 中的依赖。
+如果你是 Windows 系统，安装依赖：
 
 ```
 pip install -r requirements.txt
+```
+
+如果你是 Mac 系统或者 Linux 系统，安装依赖：
+
+```
+pip install -r requirements-in.txt
 ```
 
 ### 准备环境
