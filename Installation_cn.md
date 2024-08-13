@@ -136,6 +136,10 @@ conda activate src
 > `(src) D:\StarRailCopilot> `
 >
 > 如果你没有前缀，或者前缀是 `(base)`，说明没有成功激活虚拟环境。
+> 可能是 Conda 的初始化文件存在问题，在这种情况下，可以尝试重新初始化conda：
+> ```
+> conda init
+> ```
 
 如果你是 Windows 系统，安装依赖：
 
